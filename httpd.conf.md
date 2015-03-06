@@ -8,5 +8,6 @@ WSGIPythonPath /usr/home/rivnefish/domains/api.rivnefish.com/rivnefish-env/lib/p
     WSGIScriptAlias / /usr/home/rivnefish/domains/api.rivnefish.com/rivnefish/RivneFish/wsgi.py
     CustomLog /var/log/httpd/domains/api.rivnefish.com.log homedir
     ErrorLog /var/log/httpd/domains/api.rivnefish.com.error.log
+    WSGIPassAuthorization On
 </VirtualHost>
 ...
