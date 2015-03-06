@@ -22,3 +22,7 @@ http://api.rivnefish.com/admin/authtoken/token/
 >  	[12:34:09]	Alex K: For clients to authenticate, the token key should be included in the Authorization HTTP header. The key should be prefixed by the string literal "Token", with whitespace separating the two strings.
 >  	
 >  	[13:10:57]	Max Melnychuk: дякую
+
+
+В конфігураційному файлі обовязково додати опцію, туди ж де й WSGIScriptAlias:
+    WSGIPassAuthorization On
