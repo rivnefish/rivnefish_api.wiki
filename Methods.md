@@ -1,4 +1,4 @@
-### Date of last changes in database
+### Date of last changes in the database
 fields = ['lastchanges']
 
 `http://api.rivnefish.com/lastchanges/`
