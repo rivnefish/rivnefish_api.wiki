@@ -1,3 +1,8 @@
+### Date of last changes in database
+fields = ['lastchanges']
+
+`http://api.rivnefish.com/lastchanges/`
+
 ### Countries
 fields = ['name', 'country_id']
 
